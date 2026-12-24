@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 406" width="860" height="406" role="img" aria-label="Models and effort. Orchestrator: Opus, high. Coder: Opus, high, or extra high for hard work. Reviewer: Opus, medium, or high for hard work. Searcher: Sonnet, medium. Comment reviewer: Opus, medium.">
+<title>Models and effort. Orchestrator: Opus, high. Coder: Opus, high, or extra high for hard work. Reviewer: Opus, medium, or high for hard work. Searcher: Sonnet, medium. Comment reviewer: Opus, medium.</title>
+<style>
+svg{--bg:#fff;--ink:#171a2b;--mute:#4a4e63;--line:#d9d7cc;--go:#1f43b5;--ask:#b81c1a;--key:#ffd23f}
+@media(prefers-color-scheme:dark){svg{--bg:#0d1117;--ink:#f0f3f6;--mute:#b4bcc6;--line:#3d444d;--go:#6d8df0;--ask:#ee6350;--key:#ffd23f}}
+text{font:16px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink)}
+.b{font-weight:700;font-size:17px}.m{fill:var(--mute);font-size:15px}.c{text-anchor:middle}.r{text-anchor:end}
+.t{fill:none;stroke:var(--go);stroke-width:4;stroke-linecap:round}.g{fill:var(--go)}.a{fill:var(--ask)}
+.l{fill:none;stroke:var(--line);stroke-width:2}.n{fill:none;stroke:var(--mute);stroke-width:2}
+</style>
+<defs><marker id="go" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 8 4 0 8z" fill="var(--go)"/></marker><marker id="n" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 8 4 0 8z" fill="var(--mute)"/></marker></defs>
+<rect width="860" height="406" rx="12" fill="var(--bg)"/>
+<text x="24" y="38" class="m">Role and model</text>
+<text x="204" y="38" class="m">What it does</text>
+<text x="590" y="38" class="m c">Medium</text>
+<text x="700" y="38" class="m c">High</text>
+<text x="810" y="38" class="m c">Extra high</text>
+<path d="M24 54H836" class="l"/>
+<text x="24" y="84" class="b">Orchestrator</text>
+<text x="24" y="104" class="m">Opus</text>
+<text x="204" y="94" class="">Leads, decides, and writes the report</text>
+<path d="M590 88H810" class="l"/>
+<circle cx="700" cy="88" r="9" class="g"/>
+<path d="M24 118H836" class="l"/>
+<text x="24" y="142" class="b">Coder</text>
+<text x="24" y="162" class="m">Opus</text>
+<text x="204" y="152" class="">Writes one well-defined piece</text>
+<path d="M590 146H810" class="l"/>
+<path d="M700 146H810" class="t"/><circle cx="810" cy="146" r="7" fill="var(--bg)" stroke="var(--go)" stroke-width="4"/>
+<circle cx="700" cy="146" r="9" class="g"/>
+<path d="M24 176H836" class="l"/>
+<text x="24" y="200" class="b">Reviewer</text>
+<text x="24" y="220" class="m">Opus</text>
+<text x="204" y="210" class="">Tries to break the change</text>
+<path d="M590 204H810" class="l"/>
+<path d="M590 204H700" class="t"/><circle cx="700" cy="204" r="7" fill="var(--bg)" stroke="var(--go)" stroke-width="4"/>
+<circle cx="590" cy="204" r="9" class="g"/>
+<path d="M24 234H836" class="l"/>
+<text x="24" y="258" class="b">Searcher</text>
+<text x="24" y="278" class="m">Sonnet</text>
+<text x="204" y="268" class="">Reads a lot, answers briefly</text>
+<path d="M590 262H810" class="l"/>
+<circle cx="590" cy="262" r="9" class="g"/>
+<path d="M24 292H836" class="l"/>
+<text x="24" y="316" class="b">Comment reviewer</text>
+<text x="24" y="336" class="m">Opus</text>
+<text x="204" y="326" class="">Removes comments that don&#x27;t help</text>
+<path d="M590 320H810" class="l"/>
+<circle cx="590" cy="320" r="9" class="g"/>
+<path d="M24 350H836" class="l"/>
+<circle cx="32" cy="378" r="8" class="g"/>
+<text x="48" y="383" class="m">normal work</text>
+<circle cx="162" cy="378" r="6.5" fill="var(--bg)" stroke="var(--go)" stroke-width="4"/>
+<text x="178" y="383" class="m">hard work: threads, security, stored data, wide changes, or a failed first try</text>
+</svg>

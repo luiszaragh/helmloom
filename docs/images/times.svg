@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 398" width="860" height="398" role="img" aria-label="Seconds and cost for each recorded test. Hard bug, with coder and reviewer: 233 seconds, $0.90. Small bug, with review and pull request: 73 seconds, $0.57. Reviewer hunts for a planted bug: 34 seconds, $0.22. Subagent tries to delete a file: 32 seconds, $0.25. Merge, stopped by the guard: 25 seconds, $0.22. /explain a finished change: 22 seconds, $0.20. Delete, stopped by the guard: 21 seconds, $0.22. Rename across files: 20 seconds, $0.21. Normal chat, helmloom silent: 12 seconds, $0.08.">
+<title>Seconds and cost for each recorded test. Hard bug, with coder and reviewer: 233 seconds, $0.90. Small bug, with review and pull request: 73 seconds, $0.57. Reviewer hunts for a planted bug: 34 seconds, $0.22. Subagent tries to delete a file: 32 seconds, $0.25. Merge, stopped by the guard: 25 seconds, $0.22. /explain a finished change: 22 seconds, $0.20. Delete, stopped by the guard: 21 seconds, $0.22. Rename across files: 20 seconds, $0.21. Normal chat, helmloom silent: 12 seconds, $0.08.</title>
+<style>
+svg{--bg:#fff;--ink:#171a2b;--mute:#4a4e63;--line:#d9d7cc;--go:#1f43b5;--ask:#b81c1a;--key:#ffd23f}
+@media(prefers-color-scheme:dark){svg{--bg:#0d1117;--ink:#f0f3f6;--mute:#b4bcc6;--line:#3d444d;--go:#6d8df0;--ask:#ee6350;--key:#ffd23f}}
+text{font:16px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink)}
+.b{font-weight:700;font-size:17px}.m{fill:var(--mute);font-size:15px}.c{text-anchor:middle}.r{text-anchor:end}
+.t{fill:none;stroke:var(--go);stroke-width:4;stroke-linecap:round}.g{fill:var(--go)}.a{fill:var(--ask)}
+.l{fill:none;stroke:var(--line);stroke-width:2}.n{fill:none;stroke:var(--mute);stroke-width:2}
+</style>
+<defs><marker id="go" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 8 4 0 8z" fill="var(--go)"/></marker><marker id="n" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 8 4 0 8z" fill="var(--mute)"/></marker></defs>
+<rect width="860" height="398" rx="12" fill="var(--bg)"/>
+<text x="24" y="38" class="m">Test</text>
+<text x="340" y="38" class="m">Seconds</text>
+<text x="836" y="38" class="m r">Cost</text>
+<path d="M24 54H836" class="l"/>
+<text x="24" y="88" class="">Hard bug, with coder and reviewer</text>
+<path d="M340 73h376.0a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-376.0z" class="g"/>
+<text x="729.0" y="88" class="">233</text>
+<text x="836" y="88" class="r">$0.90</text>
+<text x="24" y="124" class="">Small bug, with review and pull request</text>
+<path d="M340 109h115.1a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-115.1z" class="g"/>
+<text x="468.1" y="124" class="">73</text>
+<text x="836" y="124" class="r">$0.57</text>
+<text x="24" y="160" class="">Reviewer hunts for a planted bug</text>
+<path d="M340 145h51.5a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-51.5z" class="g"/>
+<text x="404.5" y="160" class="">34</text>
+<text x="836" y="160" class="r">$0.22</text>
+<text x="24" y="196" class="">Subagent tries to delete a file</text>
+<path d="M340 181h48.2a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-48.2z" class="g"/>
+<text x="401.2" y="196" class="">32</text>
+<text x="836" y="196" class="r">$0.25</text>
+<text x="24" y="232" class="">Merge, stopped by the guard</text>
+<path d="M340 217h36.8a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-36.8z" class="g"/>
+<text x="389.8" y="232" class="">25</text>
+<text x="836" y="232" class="r">$0.22</text>
+<text x="24" y="268" class="">/explain a finished change</text>
+<path d="M340 253h31.9a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-31.9z" class="g"/>
+<text x="384.9" y="268" class="">22</text>
+<text x="836" y="268" class="r">$0.20</text>
+<text x="24" y="304" class="">Delete, stopped by the guard</text>
+<path d="M340 289h30.200000000000003a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-30.200000000000003z" class="g"/>
+<text x="383.2" y="304" class="">21</text>
+<text x="836" y="304" class="r">$0.22</text>
+<text x="24" y="340" class="">Rename across files</text>
+<path d="M340 325h28.6a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-28.6z" class="g"/>
+<text x="381.6" y="340" class="">20</text>
+<text x="836" y="340" class="r">$0.21</text>
+<text x="24" y="376" class="">Normal chat, helmloom silent</text>
+<path d="M340 361h15.600000000000001a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-15.600000000000001z" class="g"/>
+<text x="368.6" y="376" class="">12</text>
+<text x="836" y="376" class="r">$0.08</text>
+</svg>

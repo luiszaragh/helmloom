@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 861 336" width="861" height="336" role="img" aria-label="How one run works. Your task goes to a playbook, then work, review, the guard and a report. A searcher, a coder and a reviewer help when needed. A proven problem goes from review back to work, at most twice.">
+<title>How one run works. Your task goes to a playbook, then work, review, the guard and a report. A searcher, a coder and a reviewer help when needed. A proven problem goes from review back to work, at most twice.</title>
+<style>
+svg{--bg:#fff;--ink:#171a2b;--mute:#4a4e63;--line:#d9d7cc;--go:#1f43b5;--ask:#b81c1a;--key:#ffd23f}
+@media(prefers-color-scheme:dark){svg{--bg:#0d1117;--ink:#f0f3f6;--mute:#b4bcc6;--line:#3d444d;--go:#6d8df0;--ask:#ee6350;--key:#ffd23f}}
+text{font:16px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink)}
+.b{font-weight:700;font-size:17px}.m{fill:var(--mute);font-size:15px}.c{text-anchor:middle}.r{text-anchor:end}
+.t{fill:none;stroke:var(--go);stroke-width:4;stroke-linecap:round}.g{fill:var(--go)}.a{fill:var(--ask)}
+.l{fill:none;stroke:var(--line);stroke-width:2}.n{fill:none;stroke:var(--mute);stroke-width:2}
+</style>
+<defs><marker id="go" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 8 4 0 8z" fill="var(--go)"/></marker><marker id="n" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 8 4 0 8z" fill="var(--mute)"/></marker></defs>
+<rect width="861" height="336" rx="12" fill="var(--bg)"/>
+<path d="M501 80C501 34 360 34 360 78" class="n" stroke-dasharray="5 4" marker-end="url(#n)"/>
+<text x="430.5" y="34" class="m c">proven problem: fix it, twice at most</text>
+<path d="M78 140H783" class="t"/>
+<path d="M213 156C185 186 185 216 210 241" class="t" marker-end="url(#go)"/><path d="M228 241C253 216 253 186 227 159" class="t" marker-end="url(#go)"/><circle cx="219" cy="256" r="13" class="g"/>
+<text x="219" y="296" class="b c">Searcher</text>
+<text x="219" y="317" class="m c">Sonnet, medium</text>
+<path d="M354 156C326 186 326 216 351 241" class="t" marker-end="url(#go)"/><path d="M369 241C394 216 394 186 368 159" class="t" marker-end="url(#go)"/><circle cx="360" cy="256" r="13" class="g"/>
+<text x="360" y="296" class="b c">Coder</text>
+<text x="360" y="317" class="m c">Opus, high</text>
+<path d="M495 156C467 186 467 216 492 241" class="t" marker-end="url(#go)"/><path d="M510 241C535 216 535 186 509 159" class="t" marker-end="url(#go)"/><circle cx="501" cy="256" r="13" class="g"/>
+<text x="501" y="296" class="b c">Reviewer</text>
+<text x="501" y="317" class="m c">Opus, medium</text>
+<text x="324" y="206" class="m r">brief</text>
+<text x="396" y="206" class="m">result</text>
+<circle cx="78" cy="140" r="16" class="g" stroke="var(--bg)" stroke-width="3"/>
+<text x="78" y="97" class="b c">Your task</text>
+<text x="78" y="116" class="m c">you type it</text>
+<circle cx="219" cy="140" r="16" class="g" stroke="var(--bg)" stroke-width="3"/>
+<text x="219" y="97" class="b c">Playbook</text>
+<text x="219" y="116" class="m c">1 of 18</text>
+<circle cx="360" cy="140" r="16" class="g" stroke="var(--bg)" stroke-width="3"/>
+<text x="360" y="97" class="b c">Work</text>
+<text x="360" y="116" class="m c">does or briefs</text>
+<circle cx="501" cy="140" r="16" class="g" stroke="var(--bg)" stroke-width="3"/>
+<text x="501" y="97" class="b c">Review</text>
+<text x="501" y="116" class="m c">tries to break it</text>
+<rect x="628" y="126" width="28" height="28" transform="rotate(45 642 140)" class="a" stroke="var(--bg)" stroke-width="3"/>
+<text x="642" y="97" class="b c">Guard</text>
+<text x="642" y="116" class="m c">asks if risky</text>
+<circle cx="783" cy="140" r="16" class="g" stroke="var(--bg)" stroke-width="3"/>
+<text x="783" y="97" class="b c">Report</text>
+<text x="783" y="116" class="m c">with evidence</text>
+</svg>

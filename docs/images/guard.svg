@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" role="img" aria-label="The guard checks commands from the orchestrator and its subagents. Pushing a branch and opening a pull request go ahead. Merging, deploying, deleting, messaging and force-pushing ask you first. Both are written to a log file.">
+<title>The guard checks commands from the orchestrator and its subagents. Pushing a branch and opening a pull request go ahead. Merging, deploying, deleting, messaging and force-pushing ask you first. Both are written to a log file.</title>
+<style>
+svg{--bg:#fff;--ink:#171a2b;--mute:#4a4e63;--line:#d9d7cc;--go:#1f43b5;--ask:#b81c1a;--key:#ffd23f}
+@media(prefers-color-scheme:dark){svg{--bg:#0d1117;--ink:#f0f3f6;--mute:#b4bcc6;--line:#3d444d;--go:#6d8df0;--ask:#ee6350;--key:#ffd23f}}
+text{font:16px system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--ink)}
+.b{font-weight:700;font-size:17px}.m{fill:var(--mute);font-size:15px}.c{text-anchor:middle}.r{text-anchor:end}
+.t{fill:none;stroke:var(--go);stroke-width:4;stroke-linecap:round}.g{fill:var(--go)}.a{fill:var(--ask)}
+.l{fill:none;stroke:var(--line);stroke-width:2}.n{fill:none;stroke:var(--mute);stroke-width:2}
+</style>
+<defs><marker id="go" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 8 4 0 8z" fill="var(--go)"/></marker><marker id="n" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 8 4 0 8z" fill="var(--mute)"/></marker></defs>
+<rect width="860" height="300" rx="12" fill="var(--bg)"/>
+<rect x="24" y="52" width="150" height="48" rx="7" class="n"/>
+<text x="99" y="82" class="c">Orchestrator</text>
+<rect x="24" y="200" width="150" height="48" rx="7" class="n"/>
+<text x="99" y="230" class="c">Subagents</text>
+<path d="M174 76C236 76 220 134 272 140" class="n" marker-end="url(#n)"/><path d="M174 224C236 224 220 166 272 160" class="n" marker-end="url(#n)"/>
+<text x="222" y="72" class="m">commands</text>
+<rect x="276" y="124" width="122" height="52" rx="7" fill="var(--key)"/><text x="337" y="156" class="b c" style="fill:#171a2b">Guard</text>
+<path d="M398 140C452 134 440 74 496 70" class="t" style="stroke-width:3" marker-end="url(#go)"/>
+<path d="M398 160C452 166 440 226 484 230" fill="none" stroke="var(--ask)" stroke-width="3" stroke-linecap="round"/><path d="M482 224l12 6-12 6z" class="a"/>
+<rect x="500" y="30" width="336" height="80" rx="7" class="n"/>
+<path d="M518 61h16M528 54l7 7-7 7" class="t" style="stroke-width:3"/>
+<text x="546" y="67" class="b">Goes ahead</text>
+<text x="518" y="92" class="m">push a branch, open a pull request</text>
+<rect x="500" y="190" width="336" height="80" rx="7" class="n"/>
+<rect x="519" y="214" width="14" height="14" transform="rotate(45 526 221)" class="a"/>
+<text x="546" y="227" class="b">Asks you first</text>
+<text x="518" y="252" class="m">merge, deploy, delete, message, force-push</text>
+<path d="M668 110V128" class="n" marker-end="url(#n)"/><path d="M668 190V172" class="n" marker-end="url(#n)"/>
+<rect x="598" y="131" width="140" height="38" rx="7" class="n" stroke-dasharray="5 4"/>
+<text x="668" y="156" class="c">Log file</text>
+</svg>
