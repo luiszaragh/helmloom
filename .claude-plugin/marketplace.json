@@ -1,0 +1,13 @@
+{
+  "name": "helmloom",
+  "description": "The helmloom orchestrator plugin for Claude Code.",
+  "owner": { "name": "helmloom contributors" },
+  "plugins": [
+    {
+      "name": "helmloom",
+      "source": "./",
+      "description": "An orchestrator and subagent workflow that runs only when you type a slash command.",
+      "category": "development"
+    }
+  ]
+}

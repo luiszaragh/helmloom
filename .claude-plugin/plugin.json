@@ -1,0 +1,11 @@
+{
+  "name": "helmloom",
+  "displayName": "helmloom",
+  "version": "0.1.0",
+  "description": "An orchestrator for Claude Code that you call with /orchestrate. It picks a playbook, delegates to subagents, gets a fresh review, and asks before it merges, deploys, or deletes. Adapted from pstack.",
+  "author": { "name": "helmloom contributors" },
+  "homepage": "https://github.com/luiszaragh/helmloom",
+  "repository": "https://github.com/luiszaragh/helmloom",
+  "license": "MIT",
+  "keywords": ["orchestrator", "subagents", "workflow", "code-review", "playbooks", "explain"]
+}
